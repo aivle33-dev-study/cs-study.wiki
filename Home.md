@@ -3,6 +3,13 @@
 [![Since](https://img.shields.io/badge/since-2023.08.18-333333.svg)](https://github.com/aivle33-dev-study/cs-study)
 [![LICENSE](https://img.shields.io/github/license/aivle33-dev-study/cs-study)](https://github.com/devSquad-study/2023-CS-Study/blob/main/LICENSE.md/)
 
+## 기술 면접의 목적
+
+- 얼마나 **기본 지식**을 가지고 있는지 알아보는 과정이다.
+- 기본 지식을 얼마나 **응용**할 수 있는지 평가하는 과정이다.
+- 다른 지원자 대비 상대적으로 잘하는 부분이 있는지 알아보는 과정이다.
+- **기술적인 센스**가 있는 지 판단하는 과정이다. (일상 문제를 기술적으로 해결하는 능력, 응용력, 왜 이 기술을 사용했는지, 기술 트렌드 등)
+
 
 ## 스터디 목표
 
